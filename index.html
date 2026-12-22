@@ -1,1 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accidentalité routière — Côtes-d'Armor (22)</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside id="panel">
+    <h1>Accidentalité — 22</h1>
+    <p class="hint">Données d'exemple à remplacer par l'export BAAC × tronçons.</p>
 
+    <label for="year-select">Année</label>
+    <select id="year-select">
+      <option value="all">Toutes années (cumul)</option>
+      <option value="2022">2022</option>
+      <option value="2023">2023</option>
+      <option value="2024">2024</option>
+    </select>
+
+    <label class="checkbox">
+      <input type="checkbox" id="only-severe" />
+      Accidents graves ou mortels uniquement
+    </label>
+
+    <div id="legend">
+      <strong>Intensité (sélection)</strong>
+      <div><span style="background:#2e7d32"></span> 0–1</div>
+      <div><span style="background:#f9a825"></span> 2–4</div>
+      <div><span style="background:#ef6c00"></span> 5–8</div>
+      <div><span style="background:#b71c1c"></span> 9 et plus</div>
+    </div>
+  </aside>
+  <main id="map"></main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
