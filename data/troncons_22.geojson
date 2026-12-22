@@ -1,1 +1,57 @@
-
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "RN12 - Secteur Saint-Brieuc / Lamballe (exemple)",
+        "total": 9,
+        "graves": 3,
+        "tues": 1,
+        "par_annee": { "2022": 3, "2023": 4, "2024": 2 }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-2.7600, 48.5130],
+          [-2.6300, 48.4950],
+          [-2.5180, 48.4690]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "RD786 - Côte de Granit Rose (exemple)",
+        "total": 4,
+        "graves": 1,
+        "tues": 0,
+        "par_annee": { "2022": 1, "2023": 2, "2024": 1 }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-3.5300, 48.7950],
+          [-3.4400, 48.8250]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "RD700 - Axe Guingamp (exemple)",
+        "total": 1,
+        "graves": 0,
+        "tues": 0,
+        "par_annee": { "2022": 0, "2023": 1, "2024": 0 }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-3.1500, 48.5620],
+          [-3.0600, 48.5400]
+        ]
+      }
+    }
+  ]
+}
