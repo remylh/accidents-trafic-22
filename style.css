@@ -1,1 +1,28 @@
+* { box-sizing: border-box; }
+html, body, #map { height: 100%; margin: 0; font-family: system-ui, sans-serif; }
+body { display: flex; }
 
+#panel {
+  width: 290px;
+  padding: 16px;
+  background: #ffffff;
+  border-right: 1px solid #ddd;
+  z-index: 500;
+  overflow-y: auto;
+}
+#panel h1 { font-size: 1.2rem; margin: 0 0 6px; }
+.hint { font-size: 0.82rem; color: #555; margin: 0 0 14px; }
+label { display: block; font-size: 0.9rem; font-weight: 600; margin-top: 12px; }
+select { width: 100%; padding: 6px; margin-top: 4px; }
+.checkbox { display: flex; gap: 8px; align-items: center; font-weight: 400; cursor: pointer; }
+
+#legend { margin-top: 20px; font-size: 0.85rem; }
+#legend div { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+#legend span { width: 18px; height: 6px; border-radius: 2px; display: inline-block; }
+
+#map { flex: 1; }
+
+@media (max-width: 700px) {
+  body { flex-direction: column; }
+  #panel { width: 100%; height: auto; max-height: 42vh; border-right: none; border-bottom: 1px solid #ddd; }
+}
